@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Dashboard - CluckIn</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="index.html" class="brand">
+            <img src="img/logo.png" alt="CluckIn Logo" class="brand-logo">
+            <span class="brand-name">CluckIn</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">FindJobs</a>
+            <a href="index.html#featured-jobs">Feature Jobs</a>
+            <a href="index.html#latest-jobs">Latest Jobs</a>
+            <a href="#">Browse Companies</a>
+        </nav>
+
+        <div class="auth-actions">
+            <button type="button" class="user-pill-btn">Maya Chen &#9662;</button>
+        </div>
+    </header>
+
+    <main class="page-wrapper">
+        <!-- Hero Banner -->
+        <section class="dash-hero">
+            <h1 class="hero-title">Your next chapter starts here</h1>
+            <p class="hero-subtitle">Welcome back, Maya. Your next opportunity is one step closer.</p>
+        </section>
+
+        <!-- Sub-navigation Tabs -->
+        <nav class="sub-tabs" aria-label="Dashboard sections">
+            <button type="button" class="sub-tab active">Overview</button>
+            <button type="button" class="sub-tab">My applications</button>
+            <button type="button" class="sub-tab">Saved jobs</button>
+            <button type="button" class="sub-tab">My profile</button>
+            <button type="button" class="sub-tab">Settings</button>
+        </nav>
+
+        <!-- Dashboard Title Bar -->
+        <div class="dash-header-bar">
+            <div>
+                <h2 class="dash-title">Applicant dashboard</h2>
+                <p class="dash-subtitle">Keep track of your applications and your next steps.</p>
+            </div>
+            <div class="dash-header-actions">
+                <button type="button" class="filter-pill-btn">Last 30 days &#9662;</button>
+                <a href="category-design.html" class="primary-pill-btn">Find jobs &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 4 KPI Stat Cards -->
+        <section class="stats-grid">
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-label">Applications sent</span>
+                </div>
+                <div class="stat-mid">
+                    <span class="stat-value">12</span>
+                    <span class="stat-arrow">&#8599;</span>
+                </div>
+                <p class="stat-foot">4 applications this week</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-label">In review</span>
+                </div>
+                <div class="stat-mid">
+                    <span class="stat-value">6</span>
+                    <span class="stat-arrow">&#8599;</span>
+                </div>
+                <p class="stat-foot">Employers are reviewing your profile</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-label">Interviews</span>
+                </div>
+                <div class="stat-mid">
+                    <span class="stat-value">2</span>
+                    <span class="stat-arrow">&#8599;</span>
+                </div>
+                <p class="stat-foot">Your next interview is tomorrow</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-label">Saved jobs</span>
+                </div>
+                <div class="stat-mid">
+                    <span class="stat-value">8</span>
+                    <svg class="stat-bookmark-icon" viewBox="0 0 24 24">
+                        <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/>
+                    </svg>
+                </div>
+                <p class="stat-foot">Ready when you are</p>
+            </article>
+        </section>
+
+        <!-- Interviews & Profile Row -->
+        <section class="two-col-applicant">
+            <!-- Left: Upcoming Interviews -->
+            <article class="panel-card">
+                <div class="panel-header-between">
+                    <div>
+                        <h3 class="panel-title">Upcoming interviews</h3>
+                        <p class="panel-subtitle">You have 2 conversations to look forward to.</p>
+                    </div>
+                    <a href="#" class="accent-action-link">View all &rarr;</a>
+                </div>
+
+                <div class="interview-list">
+                    <div class="interview-item">
+                        <div class="interview-left">
+                            <div class="date-badge">
+                                <span class="date-month">DEC</span>
+                                <span class="date-day">04</span>
+                            </div>
+                            <div>
+                                <h4 class="interview-role">UX Designer &middot; Northstar</h4>
+                                <p class="interview-time">Tomorrow &middot; 10:00&ndash;10:30 AM EST</p>
+                                <p class="interview-type">Video interview</p>
+                            </div>
+                        </div>
+                        <a href="#" class="outline-pill-btn">View details &rarr;</a>
+                    </div>
+
+                    <div class="interview-item">
+                        <div class="interview-left">
+                            <div class="date-badge">
+                                <span class="date-month">DEC</span>
+                                <span class="date-day">07</span>
+                            </div>
+                            <div>
+                                <h4 class="interview-role">Visual Designer &middot; Orbit</h4>
+                                <p class="interview-time">Mon, Dec 7 &middot; 2:00&ndash;2:45 PM EST</p>
+                                <p class="interview-type">Portfolio review</p>
+                            </div>
+                        </div>
+                        <a href="#" class="outline-pill-btn">View details &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="prep-tip-box">
+                    A little preparation goes a long way. Review your portfolio before you meet.
+                </div>
+            </article>
+
+            <!-- Right: Your Profile -->
+            <article class="panel-card">
+                <div class="panel-header-between">
+                    <h3 class="panel-title">Your profile</h3>
+                    <span class="profile-percent">80%</span>
+                </div>
+                <p class="panel-subtitle">Stand out to employers with a complete profile.</p>
+
+                <div class="progress-track profile-progress">
+                    <div class="progress-fill fill-80"></div>
+                </div>
+
+                <ul class="checklist">
+                    <li class="check-done">
+                        <span>Personal information</span>
+                        <span class="check-mark">&#10003;</span>
+                    </li>
+                    <li class="check-done">
+                        <span>Resume uploaded</span>
+                        <span class="check-mark">&#10003;</span>
+                    </li>
+                    <li class="check-done">
+                        <span>Portfolio linked</span>
+                        <span class="check-mark">&#10003;</span>
+                    </li>
+                    <li class="check-done">
+                        <span>Work experience added</span>
+                        <span class="check-mark">&#10003;</span>
+                    </li>
+                    <li class="check-pending">
+                        <span>Add your skills</span>
+                        <span class="pending-arrow">&rarr;</span>
+                    </li>
+                </ul>
+
+                <a href="#" class="primary-pill-btn full-btn-mt">Complete profile &rarr;</a>
+            </article>
+        </section>
+
+        <!-- My Applications Table -->
+        <section class="panel-card table-panel">
+            <div class="panel-header-between">
+                <div>
+                    <h3 class="panel-title">My applications</h3>
+                    <p class="panel-subtitle">Every application is a step toward your next chapter.</p>
+                </div>
+                <a href="#" class="accent-action-link">View all applications &rarr;</a>
+            </div>
+
+            <div class="table-responsive">
+                <table class="dash-table">
+                    <thead>
+                        <tr>
+                            <th>Job title</th>
+                            <th>Company</th>
+                            <th>Applied on</th>
+                            <th>Status</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="cell-primary">Graphic Designer</div>
+                                <div class="cell-secondary">New York &middot; Full-time</div>
+                            </td>
+                            <td class="cell-bold">CluckIn</td>
+                            <td>Nov 24, 2026</td>
+                            <td><span class="status-badge badge-active">In review</span></td>
+                            <td class="cell-action"><a href="apply-job.html" class="accent-action-link">View details &rarr;</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="cell-primary">UX Designer</div>
+                                <div class="cell-secondary">Remote &middot; Full-time</div>
+                            </td>
+                            <td class="cell-bold">Northstar</td>
+                            <td>Nov 23, 2026</td>
+                            <td><span class="status-badge badge-active">Interview</span></td>
+                            <td class="cell-action"><a href="#" class="accent-action-link">View details &rarr;</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="cell-primary">Brand Designer</div>
+                                <div class="cell-secondary">New York &middot; Full-time</div>
+                            </td>
+                            <td class="cell-bold">Studio Form</td>
+                            <td>Dec 2, 2026</td>
+                            <td><span class="status-badge badge-neutral">Applied</span></td>
+                            <td class="cell-action"><a href="#" class="accent-action-link">View details &rarr;</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="cell-primary">Visual Designer</div>
+                                <div class="cell-secondary">Hybrid &middot; Full-time</div>
+                            </td>
+                            <td class="cell-bold">Orbit</td>
+                            <td>Nov 20, 2026</td>
+                            <td><span class="status-badge badge-active">Interview</span></td>
+                            <td class="cell-action"><a href="#" class="accent-action-link">View details &rarr;</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="table-footnote">Showing 4 of 12 applications</p>
+        </section>
+
+        <!-- Recommended For You -->
+        <section class="recommended-section">
+            <div class="panel-header-between">
+                <div>
+                    <h3 class="panel-title">Recommended for you</h3>
+                    <p class="panel-subtitle">A few opportunities that match your design experience.</p>
+                </div>
+                <a href="category-design.html" class="accent-action-link">Explore all jobs &rarr;</a>
+            </div>
+
+            <div class="rec-grid">
+                <!-- Card 1 -->
+                <article class="rec-card">
+                    <div class="rec-card-top">
+                        <span class="rec-company">CluckIn</span>
+                        <button type="button" class="bookmark-btn" aria-label="Save job">
+                            <svg class="bookmark-icon" viewBox="0 0 24 24">
+                                <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <h4 class="rec-role">Digital Designer</h4>
+                    <p class="rec-loc">New York, NY</p>
+                    <p class="rec-type">Full-time &middot; On-site</p>
+                    <p class="rec-salary">$65,000&ndash;$85,000 / year</p>
+                    <hr class="rec-divider">
+                    <div class="rec-footer">
+                        <span class="rec-posted">Posted 2 days ago</span>
+                        <a href="apply-job.html" class="primary-pill-btn btn-xs">View job &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="rec-card">
+                    <div class="rec-card-top">
+                        <span class="rec-company">Northstar</span>
+                        <button type="button" class="bookmark-btn" aria-label="Save job">
+                            <svg class="bookmark-icon" viewBox="0 0 24 24">
+                                <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <h4 class="rec-role">Product Designer</h4>
+                    <p class="rec-loc">Remote, United States</p>
+                    <p class="rec-type">Full-time &middot; Remote</p>
+                    <p class="rec-salary">$90,000&ndash;$120,000 / year</p>
+                    <hr class="rec-divider">
+                    <div class="rec-footer">
+                        <span class="rec-posted">Posted 2 days ago</span>
+                        <a href="apply-job.html" class="primary-pill-btn btn-xs">View job &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="rec-card">
+                    <div class="rec-card-top">
+                        <span class="rec-company">Studio Form</span>
+                        <button type="button" class="bookmark-btn" aria-label="Save job">
+                            <svg class="bookmark-icon" viewBox="0 0 24 24">
+                                <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <h4 class="rec-role">Motion Designer</h4>
+                    <p class="rec-loc">Brooklyn, NY</p>
+                    <p class="rec-type">Full-time &middot; Hybrid</p>
+                    <p class="rec-salary">$70,000&ndash;$95,000 / year</p>
+                    <hr class="rec-divider">
+                    <div class="rec-footer">
+                        <span class="rec-posted">Posted 2 days ago</span>
+                        <a href="apply-job.html" class="primary-pill-btn btn-xs">View job &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Compact Dashboard Footer -->
+    <footer class="dash-footer">
+        <div class="dash-footer-inner">
+            <span class="footer-logo-text">Cluck In</span>
+            <span class="footer-tagline">Great opportunities. New beginnings.</span>
+            <div class="footer-links">
+                <a href="#">Help center</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

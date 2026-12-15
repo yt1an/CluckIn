@@ -1,18 +1,18 @@
 document.addEventListener("DOMContentLoaded", () => {
     const store = window.CluckInStore;
 
-    // Save selected role on welcome.html
+    // 1. Save chosen role on welcome.html
     const roleCards = document.querySelectorAll(".role-card[data-role]");
     roleCards.forEach((card) => {
         card.addEventListener("click", () => {
             const role = card.getAttribute("data-role");
             if (store && role) {
-                store.setPendingRole(role);
+                store.setRole(role);
             }
         });
     });
 
-    // Toggle password visibility for all password fields
+    // 4. Toggle password visibility for all password fields
     const toggleButtons = document.querySelectorAll(".toggle-password");
     toggleButtons.forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -49,13 +49,14 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
-    // Handle Signup Form
+    // 2. Handle signup.html
     const signupForm = document.getElementById("signupForm");
     if (signupForm) {
         const params = new URLSearchParams(window.location.search);
         const urlRole = params.get("role");
-        if (urlRole && store) {
-            store.setPendingRole(urlRole);
+        const activeRole = urlRole || (store ? store.getRole() : "") || "applicant";
+        if (store && urlRole) {
+            store.setRole(urlRole);
         }
 
         signupForm.addEventListener("submit", (e) => {
@@ -64,8 +65,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const textInputs = signupForm.querySelectorAll('input[type="text"]');
             const passwordInputs = signupForm.querySelectorAll(".password-field");
-            const fullName = textInputs[0] ? textInputs[0].value.trim() : "CluckIn User";
-            const identifier = textInputs[1] ? textInputs[1].value.trim() : "";
+
+            const firstName = textInputs[0] ? textInputs[0].value.trim() : "";
+            const lastName = textInputs[1] ? textInputs[1].value.trim() : "";
+            const email = textInputs[2] ? textInputs[2].value.trim() : "";
             const password = passwordInputs[0] ? passwordInputs[0].value : "";
             const confirmPassword = passwordInputs[1] ? passwordInputs[1].value : "";
 
@@ -74,21 +77,21 @@ document.addEventListener("DOMContentLoaded", () => {
                 return;
             }
 
-            const role = urlRole || (store ? store.getPendingRole() : "") || "applicant";
             if (store) {
+                store.setRole(activeRole);
                 store.setUser({
-                    name: fullName || (role === "company" ? "CluckIn" : "Maya Chen"),
-                    identifier,
-                    role,
-                    loggedInAt: new Date().toISOString()
+                    firstName,
+                    lastName,
+                    email,
+                    role: activeRole
                 });
             }
 
-            redirectByRole(role);
+            redirectByRole(activeRole);
         });
     }
 
-    // Handle Login Form
+    // 3. Handle login.html
     const loginForm = document.getElementById("loginForm");
     if (loginForm) {
         loginForm.addEventListener("submit", (e) => {
@@ -96,27 +99,16 @@ document.addEventListener("DOMContentLoaded", () => {
             clearFormError(loginForm);
 
             const identifierInput = loginForm.querySelector('input[type="text"]');
-            const keepLoggedIn = loginForm.querySelector(".auth-checkbox");
-            const identifier = identifierInput ? identifierInput.value.trim() : "";
+            const email = identifierInput ? identifierInput.value.trim() : "";
+            const role = (store ? store.getRole() : "") || "applicant";
             const existingUser = store ? store.getUser() : null;
-
-            let role = (existingUser && existingUser.role) || (store ? store.getPendingRole() : "") || "applicant";
-            if (identifier.toLowerCase().includes("company") || identifier.toLowerCase().includes("hr")) {
-                role = "company";
-            }
-
-            const displayName =
-                (existingUser && existingUser.name) ||
-                (identifier.includes("@") ? identifier.split("@")[0] : identifier) ||
-                (role === "company" ? "CluckIn" : "Maya Chen");
 
             if (store) {
                 store.setUser({
-                    name: displayName,
-                    identifier,
-                    role,
-                    keepLoggedIn: keepLoggedIn ? keepLoggedIn.checked : false,
-                    loggedInAt: new Date().toISOString()
+                    firstName: (existingUser && existingUser.firstName) || email.split("@")[0] || "CluckIn",
+                    lastName: (existingUser && existingUser.lastName) || "",
+                    email,
+                    role
                 });
             }
 

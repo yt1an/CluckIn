@@ -206,16 +206,25 @@ body {
 }
 
 .category-card {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
     background-color: #efefef;
     border-radius: 8px;
-    padding: 14px 16px 46px 16px;
+    padding: 16px;
     text-decoration: none;
     color: #111111;
     font-size: 0.95rem;
     font-weight: 600;
     box-shadow: 0 3px 6px rgba(0, 0, 0, 0.12);
     transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.category-icon {
+    width: 24px;
+    height: 24px;
+    color: #c85838;
 }
 
 .category-card:hover {

@@ -103,7 +103,8 @@
         );
     }
 
-    function toggleSavedJob(jobObj) {
+    function toggleSavedJob(jobOrKey) {
+        const jobObj = typeof jobOrKey === "string" ? { key: jobOrKey, title: jobOrKey } : (jobOrKey || {});
         const saved = getSavedJobs();
         const key = String(jobObj.key || jobObj.title || "").trim().toLowerCase();
         if (!key) return { saved: false, list: saved };
@@ -179,6 +180,8 @@
         getUser,
         setUser,
         clearUser,
+        getRole: getPendingRole,
+        setRole: setPendingRole,
         getPendingRole,
         setPendingRole,
         getPostedJobs,
@@ -189,6 +192,7 @@
         isJobSaved,
         toggleSavedJob,
         getNewsletterSubscribers,
+        addNewsletter: addNewsletterSubscriber,
         addNewsletterSubscriber,
         showToast
     };

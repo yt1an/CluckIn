@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" fill="none">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="220" fill="url(#grid)"/>
+  <!-- Left: Audio waveform bars -->
+  <g stroke="rgba(255,255,255,0.42)" stroke-width="6" stroke-linecap="round">
+    <line x1="64" y1="90" x2="64" y2="130"/>
+    <line x1="84" y1="68" x2="84" y2="152"/>
+    <line x1="104" y1="50" x2="104" y2="170"/>
+    <line x1="124" y1="78" x2="124" y2="142"/>
+    <line x1="144" y1="42" x2="144" y2="178"/>
+    <line x1="164" y1="70" x2="164" y2="150"/>
+    <line x1="184" y1="88" x2="184" y2="132"/>
+    <line x1="204" y1="62" x2="204" y2="158"/>
+  </g>
+  <!-- Right: Equalizer & vinyl ring -->
+  <g transform="translate(950, 28)" stroke="rgba(255,255,255,0.34)" stroke-width="1.8">
+    <circle cx="110" cy="82" r="58"/>
+    <circle cx="110" cy="82" r="38" stroke-dasharray="6 4"/>
+    <circle cx="110" cy="82" r="14" fill="rgba(255,255,255,0.22)"/>
+  </g>
+</svg>

@@ -33,6 +33,9 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         summaryBookmark.addEventListener("click", () => {
+            summaryBookmark.classList.remove("is-popping");
+            void summaryBookmark.offsetWidth;
+            summaryBookmark.classList.add("is-popping");
             if (!store) {
                 summaryBookmark.classList.toggle("saved");
                 return;

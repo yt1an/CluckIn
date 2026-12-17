@@ -3,199 +3,147 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jobs as Design - CluckIn</title>
+    <title>Graphics &amp; Design — CluckIn</title>
     <link rel="stylesheet" href="category.css">
 </head>
 <body>
     <!-- Navbar -->
     <header class="navbar">
-        <a href="index.html" class="brand">
-            <img src="img/logo.png" alt="CluckIn Logo" class="brand-logo">
-            <span class="brand-name">CluckIn</span>
-        </a>
+        <div class="navbar-inner">
+            <a href="index.html" class="brand">
+                <img src="img/logo.png" alt="CluckIn Logo" class="brand-logo">
+                <span class="brand-name">Cluck<span class="brand-accent">In</span></span>
+            </a>
 
-        <nav class="nav-links">
-            <a href="index.html">FindJobs</a>
-            <a href="index.html#featured-jobs">Feature Jobs</a>
-            <a href="index.html#latest-jobs">Latest Jobs</a>
-            <a href="company-dashboard.html">Browse Companies</a>
-        </nav>
+            <nav class="nav-links" aria-label="Primary navigation">
+                <a href="index.html#job-openings">Find Jobs</a>
+                <a href="post-job.html">Hire Talent</a>
+                <a href="company-dashboard.html">Companies</a>
+                <a href="index.html#stats-section">About</a>
+            </nav>
 
-        <div class="auth-actions">
-            <a href="login.html" class="login-link">Log in</a>
-            <a href="welcome.html" class="join-btn">Join</a>
+            <div class="auth-actions">
+                <a href="login.html" class="login-link">Log in</a>
+                <a href="welcome.html" class="join-btn">Join</a>
+            </div>
         </div>
     </header>
 
     <main class="page-wrapper">
-        <!-- Search Hero Banner -->
-        <section class="category-hero">
-            <div class="hero-content">
-                <h1 class="hero-title">Search and Discover your Jobs Here</h1>
-                
-                <form class="search-form" id="categorySearchForm">
-                    <input 
-                        type="text" 
-                        id="categorySearchInput" 
-                        class="search-input" 
-                        placeholder="Search Jobs, Companies, or Locations..."
-                    >
+        <!-- Category Banner -->
+        <section class="category-banner">
+            <img src="img/banners/graphics-design.svg" alt="" class="category-banner-art" id="categoryBannerArt" aria-hidden="true">
+            <div class="category-banner-content">
+                <h1 class="category-banner-title" id="categoryBannerTitle">Graphics &amp; Design</h1>
+                <p class="category-banner-subtitle" id="categoryBannerSubtitle">Where great ideas take shape.</p>
+            </div>
+        </section>
+
+        <!-- Browse Header & Search -->
+        <section class="browse-section">
+            <div class="browse-header">
+                <h2 class="browse-heading">Browse Roles</h2>
+                <form class="browse-search-form" id="categorySearchForm" role="search">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7"/>
+                        <path d="M21 21l-4.35-4.35"/>
+                    </svg>
+                    <input type="search" id="categorySearchInput" class="browse-search-input" placeholder="Search">
                 </form>
-
-                <p class="hero-tags">
-                    Tags: 
-                    <a href="#" class="tag-link">Digital Marketer</a>, 
-                    <a href="#" class="tag-link">UX Designer</a>, 
-                    <a href="#" class="tag-link">Data Analyst</a>
-                </p>
             </div>
-        </section>
 
-        <!-- Category Jobs Section -->
-        <section class="category-jobs-section">
-            <h2 class="category-page-heading">Jobs as Design</h2>
-
-            <div class="category-jobs-grid">
-                <!-- Card 1 -->
-                <article class="listing-card">
-                    <div class="listing-card-inner">
-                        <div class="listing-header">
-                            <div class="listing-company">
-                                <img src="img/logo.png" alt="CluckIn" class="listing-company-logo">
-                                <span class="listing-company-name">CluckIn</span>
-                            </div>
-                            <button type="button" class="bookmark-btn" aria-label="Save job">
-                                <svg class="bookmark-icon" viewBox="0 0 24 24">
-                                    <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/>
-                                </svg>
-                            </button>
-                        </div>
-
-                        <hr class="listing-divider">
-
-                        <h3 class="listing-role">Graphic Designer</h3>
-
-                        <div class="listing-footer">
-                            <a href="apply-job.html?job=Graphic%20Designer&company=CluckIn" class="apply-btn">Apply</a>
-                        </div>
-                    </div>
-                    <div class="listing-posted">POSTED YESTERDAY</div>
-                </article>
-
-                <!-- Card 2 -->
-                <article class="listing-card">
-                    <div class="listing-card-inner">
-                        <div class="listing-header">
-                            <div class="listing-company">
-                                <img src="img/logo.png" alt="CluckIn" class="listing-company-logo">
-                                <span class="listing-company-name">CluckIn</span>
-                            </div>
-                            <button type="button" class="bookmark-btn" aria-label="Save job">
-                                <svg class="bookmark-icon" viewBox="0 0 24 24">
-                                    <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/>
-                                </svg>
-                            </button>
-                        </div>
-
-                        <hr class="listing-divider">
-
-                        <h3 class="listing-role">Designer</h3>
-
-                        <div class="listing-footer">
-                            <a href="apply-job.html?job=Designer&company=CluckIn" class="apply-btn">Apply</a>
-                        </div>
-                    </div>
-                    <div class="listing-posted">POSTED 2 DAY AGO</div>
-                </article>
-
-                <!-- Card 3 -->
-                <article class="listing-card">
-                    <div class="listing-card-inner">
-                        <div class="listing-header">
-                            <div class="listing-company">
-                                <img src="img/logo.png" alt="CluckIn" class="listing-company-logo">
-                                <span class="listing-company-name">CluckIn</span>
-                            </div>
-                            <button type="button" class="bookmark-btn" aria-label="Save job">
-                                <svg class="bookmark-icon" viewBox="0 0 24 24">
-                                    <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/>
-                                </svg>
-                            </button>
-                        </div>
-
-                        <hr class="listing-divider">
-
-                        <h3 class="listing-role">Graphic Designer</h3>
-
-                        <div class="listing-footer">
-                            <a href="apply-job.html?job=Graphic%20Designer&company=CluckIn" class="apply-btn">Apply</a>
-                        </div>
-                    </div>
-                    <div class="listing-posted">POSTED 1 WEEK AGO</div>
-                </article>
-
-                <!-- Card 4 -->
-                <article class="listing-card">
-                    <div class="listing-card-inner">
-                        <div class="listing-header">
-                            <div class="listing-company">
-                                <img src="img/logo.png" alt="CluckIn" class="listing-company-logo">
-                                <span class="listing-company-name">CluckIn</span>
-                            </div>
-                            <button type="button" class="bookmark-btn" aria-label="Save job">
-                                <svg class="bookmark-icon" viewBox="0 0 24 24">
-                                    <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/>
-                                </svg>
-                            </button>
-                        </div>
-
-                        <hr class="listing-divider">
-
-                        <h3 class="listing-role">Graphic Designer</h3>
-
-                        <div class="listing-footer">
-                            <a href="apply-job.html?job=Graphic%20Designer&company=CluckIn" class="apply-btn">Apply</a>
-                        </div>
-                    </div>
-                    <div class="listing-posted">POSTED 1 WEEK AGO</div>
-                </article>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-left">
-                <h2 class="footer-brand">Cluck In</h2>
-                <p class="footer-subtext">Stay Updated with US!<br>Follow our social media to stay updated!</p>
-                <div class="social-icons">
-                    <a href="#" class="social-link" aria-label="Facebook">
-                        <img src="img/fb.png" alt="Facebook" class="social-icon-img">
-                    </a>
-                    <a href="#" class="social-link" aria-label="Instagram">
-                        <img src="img/ig.png" alt="Instagram" class="social-icon-img">
-                    </a>
-                    <a href="#" class="social-link" aria-label="Email">
-                        <img src="img/email.png" alt="Email" class="social-icon-img">
-                    </a>
-                    <a href="#" class="social-link" aria-label="Contact">
-                        <img src="img/contact.png" alt="Contact" class="social-icon-img">
-                    </a>
+            <!-- Sub-Category Filter Bar -->
+            <div class="subcat-bar">
+                <div class="subcat-track" id="subcatTrack" role="tablist" aria-label="Sub-categories"></div>
+                <div class="subcat-arrows">
+                    <button type="button" class="circle-arrow-btn" id="subcatPrevBtn" aria-label="Scroll sub-categories left">&larr;</button>
+                    <button type="button" class="circle-arrow-btn" id="subcatNextBtn" aria-label="Scroll sub-categories right">&rarr;</button>
                 </div>
             </div>
 
-            <div class="footer-right">
-                <form class="newsletter-form" id="newsletterForm">
-                    <label for="newsletterEmail" class="newsletter-label">Subscribe to our Newsletter</label>
-                    <input type="email" id="newsletterEmail" class="newsletter-input" required>
-                    <button type="submit" class="newsletter-submit">Sign Up</button>
-                </form>
+            <!-- Job Listings Grid -->
+            <div class="jobs-grid" id="categoryJobsGrid"></div>
+
+            <!-- Pagination -->
+            <nav class="pagination-bar" id="paginationBar" aria-label="Job listings pagination"></nav>
+        </section>
+
+        <!-- Category FAQs -->
+        <section class="faq-section">
+            <h2 class="faq-heading" id="faqHeading">Graphics &amp; Design FAQs</h2>
+            <div class="faq-list" id="faqList"></div>
+        </section>
+    </main>
+
+    <!-- 3-Column White Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand-col">
+                    <a href="index.html" class="footer-brand-link">
+                        <img src="img/logo.png" alt="CluckIn Logo" class="footer-logo">
+                        <span class="footer-brand-name">Cluck<span class="brand-accent">In</span></span>
+                    </a>
+                    <p class="footer-tagline-title">Stay Updated with US!</p>
+                    <p class="footer-tagline-sub">Follow our social media accounts!</p>
+                    <div class="footer-socials">
+                        <a href="index.html#job-openings" class="footer-social-btn" aria-label="Instagram">
+                            <img src="img/ig.png" alt="Instagram">
+                        </a>
+                        <a href="index.html#job-openings" class="footer-social-btn" aria-label="Email">
+                            <img src="img/email.png" alt="Email">
+                        </a>
+                        <a href="index.html#job-openings" class="footer-social-btn" aria-label="Contact">
+                            <img src="img/contact.png" alt="Contact">
+                        </a>
+                        <a href="index.html#job-openings" class="footer-social-btn" aria-label="Facebook">
+                            <img src="img/fb.png" alt="Facebook">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links-cols">
+                    <div class="footer-col">
+                        <h3 class="footer-col-title">For Clients</h3>
+                        <ul class="footer-col-list">
+                            <li><a href="post-job.html">How to Hire</a></li>
+                            <li><a href="category.html?cat=graphics-design">Marketplace</a></li>
+                            <li><a href="company-dashboard.html">Agencies</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3 class="footer-col-title">For Freelancers</h3>
+                        <ul class="footer-col-list">
+                            <li><a href="apply-job.html">How to Apply</a></li>
+                            <li><a href="welcome.html?role=company">Become an Agency</a></li>
+                            <li><a href="applicant-dashboard.html">Forum</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3 class="footer-col-title">Company</h3>
+                        <ul class="footer-col-list">
+                            <li><a href="index.html#stats-section">About CluckIn</a></li>
+                            <li><a href="index.html#testimonials-section">Help Center</a></li>
+                            <li><a href="welcome.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-legal-links">
+                    <a href="welcome.html">Terms of Service</a>
+                    <a href="welcome.html">Privacy Policy</a>
+                </div>
+                <p class="footer-copyright">&copy; 2026 CluckIn. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
     <script src="storage.js"></script>
+    <script src="jobs-data.js"></script>
     <script src="category.js"></script>
 </body>
 </html>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" fill="none">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="220" fill="url(#grid)"/>
+  <!-- Left: Timeline & keyframes -->
+  <g stroke="rgba(255,255,255,0.32)" stroke-width="1.6">
+    <rect x="44" y="54" width="194" height="112" rx="10" fill="rgba(255,255,255,0.04)"/>
+    <line x1="60" y1="92" x2="220" y2="92"/>
+    <rect x="70" y="80" width="58" height="24" rx="4" fill="rgba(255,255,255,0.14)"/>
+    <rect x="138" y="80" width="70" height="24" rx="4" fill="rgba(255,255,255,0.1)"/>
+    <line x1="60" y1="130" x2="220" y2="130"/>
+    <rect x="92" y="118" width="90" height="24" rx="4" fill="rgba(255,255,255,0.14)"/>
+  </g>
+  <!-- Right: Frame & Play button -->
+  <g transform="translate(940, 34)" stroke="rgba(255,255,255,0.35)" stroke-width="2">
+    <rect x="20" y="20" width="180" height="114" rx="12" fill="rgba(255,255,255,0.06)"/>
+    <polygon points="96,56 96,98 134,77" fill="rgba(255,255,255,0.28)"/>
+  </g>
+</svg>

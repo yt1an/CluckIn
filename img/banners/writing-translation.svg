@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" fill="none">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="220" fill="url(#grid)"/>
+  <!-- Left: Editorial page lines -->
+  <g stroke="rgba(255,255,255,0.3)" stroke-width="1.6">
+    <rect x="48" y="38" width="154" height="144" rx="10" fill="rgba(255,255,255,0.05)"/>
+    <line x1="70" y1="68" x2="164" y2="68" stroke-width="3" stroke-linecap="round"/>
+    <line x1="70" y1="94" x2="180" y2="94" stroke-linecap="round"/>
+    <line x1="70" y1="114" x2="174" y2="114" stroke-linecap="round"/>
+    <line x1="70" y1="134" x2="150" y2="134" stroke-linecap="round"/>
+    <line x1="70" y1="154" x2="130" y2="154" stroke-linecap="round"/>
+  </g>
+  <!-- Right: Quote marks & fountain nib -->
+  <g transform="translate(945, 36)" stroke="rgba(255,255,255,0.35)" stroke-width="2">
+    <path d="M 40 40 L 95 20 L 135 60 L 115 115 L 40 40 Z" fill="rgba(255,255,255,0.08)"/>
+    <circle cx="88" cy="68" r="7" fill="rgba(255,255,255,0.4)"/>
+    <path d="M 155 44 C 185 44, 195 72, 175 96" stroke-dasharray="4 4"/>
+    <circle cx="175" cy="96" r="4" fill="#ffffff"/>
+  </g>
+</svg>

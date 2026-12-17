@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" fill="none">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="220" fill="url(#grid)"/>
+  <!-- Left: Terminal window & code lines -->
+  <g stroke="rgba(255,255,255,0.32)" stroke-width="1.5">
+    <rect x="44" y="42" width="196" height="132" rx="10" fill="rgba(255,255,255,0.05)"/>
+    <line x1="44" y1="68" x2="240" y2="68"/>
+    <circle cx="62" cy="55" r="3.5" fill="rgba(255,255,255,0.6)"/>
+    <circle cx="75" cy="55" r="3.5" fill="rgba(255,255,255,0.4)"/>
+    <line x1="62" y1="90" x2="148" y2="90" stroke-width="3" stroke-linecap="round"/>
+    <line x1="78" y1="110" x2="195" y2="110" stroke-width="3" stroke-linecap="round" stroke="rgba(255,255,255,0.2)"/>
+    <line x1="78" y1="130" x2="170" y2="130" stroke-width="3" stroke-linecap="round" stroke="rgba(255,255,255,0.2)"/>
+    <line x1="62" y1="150" x2="120" y2="150" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Right: Code brackets & node graph -->
+  <g transform="translate(930, 32)" stroke="rgba(255,255,255,0.36)" stroke-width="2">
+    <path d="M 60 30 L 30 78 L 60 126" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 160 30 L 190 78 L 160 126" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="124" y1="24" x2="96" y2="132" stroke-linecap="round"/>
+    <circle cx="215" cy="40" r="7" fill="rgba(255,255,255,0.18)"/>
+    <circle cx="228" cy="110" r="7" fill="rgba(255,255,255,0.18)"/>
+    <line x1="215" y1="47" x2="228" y2="103" stroke-dasharray="4 3"/>
+  </g>
+</svg>

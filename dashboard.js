@@ -175,6 +175,9 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             btn.addEventListener("click", () => {
+                btn.classList.remove("is-popping");
+                void btn.offsetWidth;
+                btn.classList.add("is-popping");
                 const result = store.toggleSavedJob({
                     key: jobKey,
                     title,
@@ -190,6 +193,9 @@ document.addEventListener("DOMContentLoaded", () => {
         const bookmarkBtns = document.querySelectorAll(".bookmark-btn");
         bookmarkBtns.forEach((btn) => {
             btn.addEventListener("click", () => {
+                btn.classList.remove("is-popping");
+                void btn.offsetWidth;
+                btn.classList.add("is-popping");
                 btn.classList.toggle("saved");
             });
         });

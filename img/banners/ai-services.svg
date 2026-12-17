@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" fill="none">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="220" fill="url(#grid)"/>
+  <!-- Left: Neural network nodes -->
+  <g stroke="rgba(255,255,255,0.32)" stroke-width="1.5">
+    <line x1="74" y1="64" x2="146" y2="48"/>
+    <line x1="74" y1="64" x2="146" y2="110"/>
+    <line x1="74" y1="152" x2="146" y2="110"/>
+    <line x1="74" y1="152" x2="146" y2="168"/>
+    <line x1="146" y1="48" x2="218" y2="110"/>
+    <line x1="146" y1="110" x2="218" y2="110"/>
+    <line x1="146" y1="168" x2="218" y2="110"/>
+    <circle cx="74" cy="64" r="9" fill="rgba(255,255,255,0.18)"/>
+    <circle cx="74" cy="152" r="9" fill="rgba(255,255,255,0.18)"/>
+    <circle cx="146" cy="48" r="9" fill="rgba(255,255,255,0.18)"/>
+    <circle cx="146" cy="110" r="11" fill="rgba(255,255,255,0.28)"/>
+    <circle cx="146" cy="168" r="9" fill="rgba(255,255,255,0.18)"/>
+    <circle cx="218" cy="110" r="11" fill="rgba(255,255,255,0.28)"/>
+  </g>
+  <!-- Right: Sparkle & prompt frame -->
+  <g transform="translate(950, 32)" stroke="rgba(255,255,255,0.36)" stroke-width="1.8">
+    <rect x="20" y="24" width="176" height="108" rx="14" stroke-dasharray="5 4"/>
+    <path d="M 108 44 L 116 70 L 142 78 L 116 86 L 108 112 L 100 86 L 74 78 L 100 70 Z" fill="rgba(255,255,255,0.22)"/>
+  </g>
+</svg>
